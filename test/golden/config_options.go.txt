@@ -169,8 +169,9 @@ func (o optionMyDocumentedIntImpl) String() string {
 	return fmt.Sprintf("%s: %+v", name, value)
 }
 
-/*MyDocumentedInt does something
- */
+/*
+MyDocumentedInt does something
+*/
 func (optionNamespace) MyDocumentedInt(o int) Option {
 	return optionMyDocumentedIntImpl{
 		o: o,
@@ -202,8 +203,9 @@ func (o optionMyCommentedIntImpl) String() string {
 	return fmt.Sprintf("%s: %+v", name, value)
 }
 
-/*MyCommentedInt for some reason
- */
+/*
+MyCommentedInt for some reason
+*/
 func (optionNamespace) MyCommentedInt(o int) Option {
 	return optionMyCommentedIntImpl{
 		o: o,
@@ -491,8 +493,9 @@ func (o optionMyURLImpl) String() string {
 	return fmt.Sprintf("%s: %+v", name, value)
 }
 
-/*MyURL types requiring imports
- */
+/*
+MyURL types requiring imports
+*/
 func (optionNamespace) MyURL(o url.URL) Option {
 	return optionMyURLImpl{
 		o: o,
@@ -881,8 +884,9 @@ func (o optionWithJsonTagButNoOptionsImpl) String() string {
 	return fmt.Sprintf("%s: %+v", name, value)
 }
 
-/*WithJsonTagButNoOptions ensure we can handle multiple tags
- */
+/*
+WithJsonTagButNoOptions ensure we can handle multiple tags
+*/
 func (optionNamespace) WithJsonTagButNoOptions(o string) Option {
 	return optionWithJsonTagButNoOptionsImpl{
 		o: o,

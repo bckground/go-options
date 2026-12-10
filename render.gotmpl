@@ -132,7 +132,7 @@ func (o {{ $implName }}) String() string {
 
 {{ if .Docs }}
 /*
-{{- range $i, $doc := .Docs }}{{ if eq $i 0 }}{{ $name }} {{ end }}{{ $doc }}{{ end -}}
+{{ range $i, $doc := .Docs }}{{ if eq $i 0 }}{{ $name }} {{ end }}{{ $doc }}{{ end -}}
 */
 {{ end -}}
 func ({{ $.optionNamespaceType }}) {{ $name }}(
